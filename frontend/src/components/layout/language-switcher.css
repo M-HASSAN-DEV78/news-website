@@ -1,0 +1,22 @@
+.lang-switcher {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-utility);
+  font-size: var(--step-caption);
+}
+.lang-switcher__icon { color: var(--ink-faint); }
+.lang-switcher button {
+  background: none;
+  border: none;
+  color: var(--ink-faint);
+  padding: 2px;
+  font-family: inherit;
+  font-size: inherit;
+  transition: color var(--dur-fast) var(--ease);
+}
+.lang-switcher button.is-active { color: var(--teal); font-weight: 600; }
+.lang-switcher button:hover { color: var(--ink); }
+.lang-switcher__divider { color: var(--line-strong); }
+
+.lang-switcher--compact { font-size: var(--step-small); }

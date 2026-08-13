@@ -1,0 +1,16 @@
+.category-section__grid {
+  display: grid;
+  gap: var(--sp-6) var(--sp-5);
+}
+.category-section__grid--3 { grid-template-columns: repeat(3, 1fr); }
+.category-section__grid--4 { grid-template-columns: repeat(4, 1fr); }
+.category-section__grid--2 { grid-template-columns: repeat(2, 1fr); }
+
+@media (max-width: 960px) {
+  .category-section__grid--3, .category-section__grid--4 { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 560px) {
+  .category-section__grid--3, .category-section__grid--4, .category-section__grid--2 {
+    grid-template-columns: 1fr;
+  }
+}

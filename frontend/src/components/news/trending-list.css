@@ -1,0 +1,42 @@
+.trending-list--list .trending-list__item {
+  display: flex;
+  gap: var(--sp-3);
+  padding-block: var(--sp-4);
+  border-top: 1px solid var(--line);
+}
+.trending-list--list .trending-list__item:first-child { border-top: none; padding-top: 0; }
+
+.trending-list__rank {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.7rem;
+  color: var(--gold);
+  line-height: 1;
+  min-width: 2ch;
+}
+
+.trending-list__content { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.trending-list__content h4 { font-size: var(--step-base); line-height: 1.35; font-weight: 600; font-family: var(--font-body); }
+.trending-list__content h4 a:hover { color: var(--wire-red-dim); }
+.trending-list__time {
+  font-family: var(--font-utility);
+  font-size: var(--step-caption);
+  color: var(--ink-faint);
+}
+[lang="ur"] .trending-list__time, .lang-ur .trending-list__time { font-family: var(--font-urdu-body); }
+
+/* horizontal scroll layout, used on mobile home sections */
+.trending-list--row {
+  display: flex;
+  gap: var(--sp-4);
+  overflow-x: auto;
+  padding-bottom: var(--sp-2);
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+}
+.trending-list--row .trending-list__item {
+  scroll-snap-align: start;
+  flex: 0 0 260px;
+  display: flex;
+  gap: var(--sp-3);
+}

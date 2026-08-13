@@ -1,0 +1,38 @@
+.share-buttons {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  padding-block: var(--sp-4);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.share-buttons__label {
+  font-family: var(--font-utility);
+  font-size: var(--step-caption);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ink-faint);
+}
+[lang="ur"] .share-buttons__label, .lang-ur .share-buttons__label { font-family: var(--font-urdu-body); text-transform: none; }
+.share-buttons ul {
+  display: flex;
+  gap: var(--sp-2);
+}
+.share-buttons__btn {
+  width: 34px;
+  height: 34px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 1px solid var(--line-strong);
+  color: var(--ink-soft);
+  background: var(--surface);
+  transition: background var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease), border-color var(--dur-fast) var(--ease);
+}
+.share-buttons__btn:hover {
+  background: var(--teal);
+  border-color: var(--teal);
+  color: #fff;
+}
+.share-buttons--compact { border: none; padding: 0; }

@@ -1,0 +1,13 @@
+.static-page { padding-block: var(--sp-5) var(--sp-9); max-width: 760px; }
+.static-page h1 { font-size: var(--step-h1); margin-block: var(--sp-3) var(--sp-4); }
+.static-page__lead {
+  font-size: var(--step-lead);
+  color: var(--ink-soft);
+  margin-bottom: var(--sp-6);
+  line-height: 1.6;
+}
+.static-page__body { display: flex; flex-direction: column; gap: var(--sp-4); }
+.static-page__body p { line-height: 1.75; color: var(--ink); }
+.static-page__body h2 { font-size: var(--step-h3); margin-top: var(--sp-5); }
+.static-page__body ul { list-style: disc; padding-inline-start: 1.4em; display: flex; flex-direction: column; gap: 6px; }
+.static-page__body.lang-ur { line-height: 2; }

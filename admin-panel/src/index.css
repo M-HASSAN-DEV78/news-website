@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-line;
+  }
+  html, body, #root {
+    height: 100%;
+  }
+  body {
+    @apply bg-paper text-ink_text font-sans antialiased;
+  }
+  :focus-visible {
+    outline: 2px solid #C4293A;
+    outline-offset: 2px;
+  }
+  ::selection {
+    background: #F0C9CE;
+  }
+}
+
+@layer components {
+  /* Press-stamp status badge: rotated, double-ruled, like a wire service stamp */
+  .stamp {
+    @apply inline-flex items-center gap-1 font-mono text-[10px] tracking-widest uppercase px-2 py-1 rounded-sm border;
+    transform: rotate(-1.5deg);
+  }
+  .stamp::before {
+    content: "";
+    @apply w-1.5 h-1.5 rounded-full;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar { width: 6px; height: 6px; }
+  .scrollbar-thin::-webkit-scrollbar-thumb { background: #D8D3C4; border-radius: 4px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

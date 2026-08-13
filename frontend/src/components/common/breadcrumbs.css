@@ -1,0 +1,19 @@
+.breadcrumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+}
+.breadcrumbs li {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: var(--step-caption);
+  color: var(--ink-faint);
+  font-family: var(--font-utility);
+}
+[lang="ur"] .breadcrumbs li, .lang-ur .breadcrumbs li { font-family: var(--font-urdu-body); }
+.breadcrumbs a { color: var(--ink-faint); transition: color var(--dur-fast) var(--ease); }
+.breadcrumbs a:hover { color: var(--teal); text-decoration: underline; }
+.breadcrumbs [aria-current="page"] { color: var(--ink-soft); }
+.breadcrumbs__sep { opacity: 0.6; flex-shrink: 0; }

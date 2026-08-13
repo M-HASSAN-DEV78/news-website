@@ -1,0 +1,18 @@
+.search-page { padding-block: var(--sp-6) var(--sp-9); }
+.search-page__title { font-size: var(--step-h2); margin-bottom: var(--sp-4); }
+.search-page__bar { max-width: 640px; margin-bottom: var(--sp-6); }
+.search-page__count {
+  font-family: var(--font-utility);
+  font-size: var(--step-small);
+  color: var(--ink-faint);
+  margin-bottom: var(--sp-5);
+}
+.search-page__results {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-5);
+}
+.search-page__results > * + * {
+  padding-top: var(--sp-5);
+  border-top: 1px solid var(--line);
+}
